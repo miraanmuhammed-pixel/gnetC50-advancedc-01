@@ -12,6 +12,8 @@ class Program
         // 2- Type Safety: Errors are caught at compile time rather than runtime.
         // 3- Performance: Eliminates the need for boxing/unboxing (converting between value types and object) and casting.
 
-        
+        #region q2
+/
+        #endregion
     }
 }
